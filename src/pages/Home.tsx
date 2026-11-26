@@ -115,7 +115,6 @@ export default function Home() {
         </div>
 
         <div className="hero-emblem-container">
-          <div className="emblem-glow"></div>
           <img 
             src={serverIcon} 
             alt="Máy chủ Rainbow Paradise" 
