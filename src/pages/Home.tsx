@@ -36,31 +36,6 @@ export default function Home() {
             <span>Sword & Staff • Rainbow Paradise</span>
           </div>
         </Link>
-
-        <ul className="nav-links">
-          <li>
-            <a 
-              href={DISCORD_URL} 
-              target="_blank" 
-              rel="noreferrer"
-              className="flex items-center gap-1.5 hover:text-[#c084fc] transition"
-            >
-              <FontAwesomeIcon icon={faDiscord} className="text-[#818cf8]" />
-              <span>Discord</span>
-            </a>
-          </li>
-          <li>
-            <a 
-              href={ZALO_URL} 
-              target="_blank" 
-              rel="noreferrer"
-              className="flex items-center gap-1.5 hover:text-[#60a5fa] transition"
-            >
-              <ZaloOfficialIcon className="w-4 h-4" />
-              <span>Zalo</span>
-            </a>
-          </li>
-        </ul>
       </nav>
 
       {/* HERO SECTION */}
