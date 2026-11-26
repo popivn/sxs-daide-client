@@ -9,10 +9,17 @@ import '../App.css'
 const DISCORD_URL = 'https://discord.gg/nSJnaJtGSn'
 const ZALO_URL = 'https://zalo.me/g/budq4ofaozltlcedmsti'
 
-function ZaloIcon({ className = 'w-4 h-4' }: { className?: string }) {
+function ZaloOfficialIcon({ className = 'w-5 h-5' }: { className?: string }) {
   return (
-    <svg viewBox="0 0 48 48" fill="currentColor" className={className}>
-      <path d="M24 4C12.95 4 4 12.95 4 24c0 4.1 1.25 7.9 3.4 11.08L5.2 42.42c-.22.75.46 1.43 1.21 1.21l7.34-2.2C16.9 43.1 20.35 44 24 44c11.05 0 20-8.95 20-20S35.05 4 24 4zm2 27.5h-9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5h6.38l-7.44-9.3c-.34-.43-.44-.99-.26-1.51.18-.52.66-.89 1.22-.89h8.6c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5h-5.98l7.44 9.3c.34.43.44.99.26 1.51-.18.52-.66.89-1.22.89zm9 0c-.83 0-1.5-.67-1.5-1.5v-11c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5v11c0 .83-.67 1.5-1.5 1.5z" />
+    <svg viewBox="0 0 48 48" className={className} fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path
+        d="M24 4C13 4 4 12.3 4 22.5C4 26.6 5.5 30.4 8 33.5L5.5 41.5C5.3 42.1 5.9 42.7 6.5 42.5L14.8 39.5C17.6 40.5 20.7 41 24 41C35 41 44 32.7 44 22.5C44 12.3 35 4 24 4Z"
+        fill="#0068FF"
+      />
+      <path
+        d="M23.8 28.5H15.2C14.5 28.5 14 28 14 27.3C14 26.9 14.2 26.5 14.5 26.2L20.8 19.3H15.2C14.5 19.3 14 18.8 14 18.1C14 17.4 14.5 16.9 15.2 16.9H23.5C24.2 16.9 24.7 17.4 24.7 18.1C24.7 18.5 24.5 18.9 24.2 19.2L17.8 26.1H23.8C24.5 26.1 25 26.6 25 27.3C25 28 24.5 28.5 23.8 28.5ZM28 28.5C27.2 28.5 26.6 27.9 26.6 27.1V18.3C26.6 17.5 27.2 16.9 28 16.9C28.8 16.9 29.4 17.5 29.4 18.3V27.1C29.4 27.9 28.8 28.5 28 28.5ZM34.5 28.5C32.3 28.5 30.5 26.7 30.5 24.5V20.9C30.5 18.7 32.3 16.9 34.5 16.9C36.7 16.9 38.5 18.7 38.5 20.9V24.5C38.5 26.7 36.7 28.5 34.5 28.5ZM34.5 19.3C33.6 19.3 32.9 20 32.9 20.9V24.5C32.9 25.4 33.6 26.1 34.5 26.1C35.4 26.1 36.1 25.4 36.1 24.5V20.9C36.1 20 35.4 19.3 34.5 19.3Z"
+        fill="white"
+      />
     </svg>
   )
 }
@@ -36,9 +43,9 @@ export default function Home() {
               href={DISCORD_URL} 
               target="_blank" 
               rel="noreferrer"
-              className="flex items-center gap-1.5 hover:text-[#5865F2] transition"
+              className="flex items-center gap-1.5 hover:text-[#c084fc] transition"
             >
-              <FontAwesomeIcon icon={faDiscord} />
+              <FontAwesomeIcon icon={faDiscord} className="text-[#818cf8]" />
               <span>Discord</span>
             </a>
           </li>
@@ -47,9 +54,9 @@ export default function Home() {
               href={ZALO_URL} 
               target="_blank" 
               rel="noreferrer"
-              className="flex items-center gap-1.5 hover:text-[#0068ff] transition"
+              className="flex items-center gap-1.5 hover:text-[#60a5fa] transition"
             >
-              <ZaloIcon className="w-3.5 h-3.5" />
+              <ZaloOfficialIcon className="w-4 h-4" />
               <span>Zalo</span>
             </a>
           </li>
@@ -72,28 +79,34 @@ export default function Home() {
               href={DISCORD_URL} 
               target="_blank"
               rel="noreferrer"
-              className="btn-primary flex items-center gap-2 shadow-lg"
-              style={{ background: 'linear-gradient(135deg, #5865F2, #4752C4)', borderColor: '#7983f5' }}
+              className="btn-primary flex items-center gap-2.5 shadow-lg shadow-purple-900/40"
+              style={{
+                background: 'linear-gradient(135deg, #6366f1 0%, #4f46e5 100%)',
+                borderColor: '#818cf8',
+              }}
             >
-              <FontAwesomeIcon icon={faDiscord} className="btn-icon text-white" />
-              Kênh Discord
+              <FontAwesomeIcon icon={faDiscord} className="btn-icon text-white text-base" />
+              <span>Kênh Discord</span>
             </a>
             <a 
               href={ZALO_URL} 
               target="_blank"
               rel="noreferrer"
-              className="btn-primary flex items-center gap-2 shadow-lg"
-              style={{ background: 'linear-gradient(135deg, #0068ff, #004bbd)', borderColor: '#428eff' }}
+              className="btn-primary flex items-center gap-2.5 shadow-lg shadow-blue-900/40"
+              style={{
+                background: 'linear-gradient(135deg, #0284c7 0%, #0369a1 100%)',
+                borderColor: '#38bdf8',
+              }}
             >
-              <ZaloIcon className="w-4 h-4 text-white" />
-              Nhóm Zalo
+              <ZaloOfficialIcon className="w-5 h-5 drop-shadow" />
+              <span>Nhóm Zalo</span>
             </a>
           </div>
 
           <div className="hero-stats">
             <div className="stat-item">
               <div className="stat-header">
-                <FontAwesomeIcon icon={faTrophy} className="stat-icon" />
+                <FontAwesomeIcon icon={faTrophy} className="stat-icon text-pink-400" />
                 <h3>Top 1</h3>
               </div>
               <p>Guild Rank</p>
