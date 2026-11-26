@@ -1,6 +1,10 @@
 @import "tailwindcss";
 
 @theme {
+  --font-fantasy: 'Grenze Gotisch', cursive;
+  --font-grenze: 'Grenze', serif;
+  --font-philosopher: 'Philosopher', sans-serif;
+  --font-cormorant: 'Cormorant Garamond', serif;
   --font-cinzel: 'Cinzel', serif;
 }
 
